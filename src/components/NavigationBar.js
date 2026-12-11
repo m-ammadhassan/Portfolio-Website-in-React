@@ -1,6 +1,6 @@
 import React from 'react';
 import '../styles/NavigationBar.css'
-import {Container, Nav, Navbar} from 'react-bootstrap';
+import {Button, Container, Nav, Navbar} from 'react-bootstrap';
 import {FontAwesomeIcon} from '@fortawesome/react-fontawesome';
 import {faCircleChevronDown} from '@fortawesome/free-solid-svg-icons';
 import {useNavigationScroll} from '../custom_hooks/useNavigationScroll';
@@ -18,7 +18,7 @@ function NavigationBar()
                     {/* Navigation Bar Title */}
                     <Navbar.Brand href="#home" className="me-0">
                         <h1>
-                            Portfo<span>lio.</span>
+                            <span>&lt;</span>Ammad Hassan<span> /&gt;</span>
                         </h1>
                     </Navbar.Brand>
 
@@ -35,10 +35,16 @@ function NavigationBar()
                             <Nav.Link href="#home" className="mx-lg-2 active">Home</Nav.Link>
                             <Nav.Link href="#about" className="mx-lg-2">About</Nav.Link>
                             <Nav.Link href="#skills" className="mx-lg-2">Skills</Nav.Link>
-                            <Nav.Link href="#work" className="mx-lg-2">Work</Nav.Link>
-                            <Nav.Link href="#services" className="mx-lg-2">Services</Nav.Link>
+                            {/* <Nav.Link href="#work" className="mx-lg-2">Work</Nav.Link> */}
+                            {/* <Nav.Link href="#services" className="mx-lg-2">Services</Nav.Link> */}
+                            <Nav.Link href="#projects" className="mx-lg-2">Projects</Nav.Link>
+                            <Nav.Link href="#experience" className="mx-lg-2">Experience</Nav.Link>
                             <Nav.Link href="#contact" className="mx-lg-2">Contact</Nav.Link>
                         </Nav>
+
+                        <section>
+                            <Button>Download CV</Button>
+                        </section>
                     </Navbar.Collapse>
 
                 </Container>
