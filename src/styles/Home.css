@@ -4,6 +4,7 @@
     background-position: center;
     background-size: cover;
     background-attachment: fixed;
+    color: #dfe6e9;
 }
 
 .home .container
@@ -19,13 +20,7 @@
 .home .home-content
 {
     background-color: rgba(0, 0, 0, 0.4);
-    width: fit-content;
     height: fit-content;
-}
-
-.home .home-content h4
-{
-    color: #dfe6e9;
 }
 
 .home .home-content h1
@@ -35,5 +30,10 @@
 
 .home .home-content h4 span
 {
-    color: #feca57;
+    color: #ca1b71;
+}
+
+.home .home-content .home-socials a
+{
+    color: #dfe6e9;
 }
