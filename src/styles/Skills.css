@@ -14,12 +14,6 @@
     font-size: 1.25rem;
 }
 
-.skill-progress
-{
-    height: 0.5rem;
-}
-
-.skill-progress .progress-bar
-{
-    background-color: #0abde3;
+.skills-card {
+    min-height: 10rem;
 }

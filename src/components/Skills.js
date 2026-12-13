@@ -1,8 +1,9 @@
 import React, {useContext} from 'react';
 import '../styles/Default.css';
 import '../styles/Skills.css';
-import { Col, Container, ProgressBar, Row } from 'react-bootstrap';
+import { Card, Col, Container, Row } from 'react-bootstrap';
 import SkillsContext from '../contexts/skillsContext';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 
 function Skills()
 {
@@ -21,14 +22,21 @@ function Skills()
 
                 <Row className="pt-4 pb-5">
                 {
-                    skillsList.map( (skill, i) => {
+                    skillsList.map( (group, i) => {
                         return(
-                        <Col lg={6} className="mt-4 mt-lg-5 px-4" key={i}>
-                            <div className="skill-data d-flex justify-content-between">
-                                <h3>{skill.skillName}</h3>
-                                <h3>{`${skill.skillValue}%`}</h3>
-                            </div>
-                            <ProgressBar now={skill.skillValue} className="skill-progress" />
+                        <Col lg={4} md={6} className="mt-4 mt-lg-5 px-4" key={i}>
+                            <Card className="skills-card h-100">
+                                <Card.Body className="text-center">
+                                    <Card.Title>
+                                        <FontAwesomeIcon icon={group.groupIcon} size="2x" className="mb-2" /> <br/>
+                                        <span>{group.groupName}</span>
+                                    </Card.Title>
+
+                                    <Card.Text>
+                                        {group.skills.join(", ")}
+                                    </Card.Text>
+                                </Card.Body>
+                            </Card>
                         </Col>
                         );
                     } )
