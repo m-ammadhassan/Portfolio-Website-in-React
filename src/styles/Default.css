@@ -3,6 +3,11 @@ body
     background-color: #dfe6e9;
 }
 
+.text-justify
+{
+    text-align: justify;
+}
+
 .section-head h2
 {
     color: #222f3e;
