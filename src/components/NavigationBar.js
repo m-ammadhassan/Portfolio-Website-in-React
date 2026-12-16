@@ -38,7 +38,7 @@ function NavigationBar()
                             {/* <Nav.Link href="#work" className="mx-lg-2">Work</Nav.Link> */}
                             {/* <Nav.Link href="#services" className="mx-lg-2">Services</Nav.Link> */}
                             <Nav.Link href="#projects" className="mx-lg-2">Projects</Nav.Link>
-                            <Nav.Link href="#experience" className="mx-lg-2">Experience</Nav.Link>
+                            <Nav.Link href="#journey" className="mx-lg-2">Journey</Nav.Link>
                             <Nav.Link href="#contact" className="mx-lg-2">Contact</Nav.Link>
                         </Nav>
 

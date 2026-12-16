@@ -7,6 +7,7 @@ import Skills from './components/Skills';
 import Projects from './components/Projects';
 import Services from './components/Services';
 import Contact from './components/Contact';
+import Journey from './components/Journey';
 
 function App()
 {
@@ -17,7 +18,8 @@ function App()
       <About />
       <Skills />
       <Projects />
-      <Services />
+      <Journey />
+      {/* <Services /> */}
       <Contact />
     </>
   );

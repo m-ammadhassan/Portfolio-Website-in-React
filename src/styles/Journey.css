@@ -1,0 +1,31 @@
+.journey .journey-card
+{
+    border: none;
+    border-left: 4px solid #0abde3;
+    box-shadow: 0 4px 12px rgba(34, 47, 62, 0.1);
+}
+
+.journey .nav-tabs .nav-link
+{
+    color: #222f3e;
+    font-weight: 600;
+}
+
+.journey .nav-tabs .nav-link.active
+{
+    color: #0abde3;
+}
+
+@media screen and (max-width: 576px)
+{
+    .journey .nav-tabs
+    {
+        flex-wrap: nowrap;
+    }
+
+    .journey .nav-tabs .nav-link
+    {
+        padding: 0.5rem 0.25rem;
+        font-size: 0.9rem;
+    }
+}
